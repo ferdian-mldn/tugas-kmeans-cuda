@@ -1,0 +1,6 @@
+*.csv
+*.nsys-rep
+*.sqlite
+devquery
+gen_rfm
+kmeans_cuda
