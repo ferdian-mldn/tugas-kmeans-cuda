@@ -10,7 +10,7 @@ Implementasi komputasi paralel dan sistem basis data terdistribusi untuk mengelo
 
 ## Video Demonstrasi (YouTube)
 
-- **Tautan Video:** *(isi setelah upload ke YouTube — contoh: `https://youtu.be/xxxxxxxxxxx`)*
+- **Tautan Video:** *(`https://youtu.be/ciNzs_8rn8k`)*
 - **Ringkasan Isi Video:**
   1. Penjelasan studi kasus & normalisasi Z-score
   2. Arsitektur 3 shard PostgreSQL (fragmentasi horizontal + logical replication)
